@@ -1,48 +1,61 @@
-# Ender + SQLite
+# Ender + SQLite — alpha.16
 
-Application autonome **ender/demo-sqlite**, profil **web**, stockage **sqlite** par défaut. Ses dépendances, son espace de noms App et ses données lui appartiennent.
+Application autonome ender/demo-sqlite, profil web. **Configuration active dans sqlite** : paramètres, modules, services, commandes et routes. Chaque projet garde ses dépendances, ses sources et ses données.
 
 ## Démarrage
 
-Depuis ce dossier :
+Depuis ce dossier, installer les dépendances :
 
     composer install
+
+Préparer les coordonnées minimales du stockage dans .env/.env.local ou dans le processus. Dans un nouvel export, initialiser explicitement :
+
+    php bin/console config:init --file=resources/configuration.initial.json --execute
+    php bin/console config:status
     php bin/console about
-    composer test
 
-Pour servir l'application :
+La copie de développement présente sur cette machine est déjà initialisée. config:init refuse d'écraser une configuration existante.
 
-    php bin/console assets:install
-    php -S 127.0.0.1:8082 -t public
+Le fichier resources/configuration.initial.json sert uniquement au premier import. Il ne sera jamais relu au démarrage et peut être retiré après installation. Aucun fichier PHP du dossier config ne fournit de réglages au noyau.
 
-## Base de données
+## Modifier la configuration
 
-SQLite est stocké dans var/storage/notes.sqlite ; pdo_sqlite est requis.
+    php bin/console config:status
+    php bin/console config:export --file=var/configuration-edit.json
 
-Le démarrage HTTP ne crée pas de table. Initialiser explicitement la démonstration :
+Après édition du document, utiliser la révision affichée, par exemple :
+
+    php bin/console config:import --file=var/configuration-edit.json --expected-revision=1 --execute
+
+Une révision périmée est refusée. L'export est privé et peut contenir les paramètres de connexion applicatifs ; il refuse un fichier de destination existant.
+
+Les quatre backends MySQL, SQLite, JSON et YAML sont disponibles. Le backend SQL requiert ender/doctrine-dbal et son extension PDO ; YAML requiert ext-yaml. Pour changer de stockage, exporter le document, changer les coordonnées de démarrage puis l'initialiser dans la destination. La source reste conservée.
+
+## SQLite et données métier
+
+La configuration est persistée dans var/storage/config.sqlite ; les notes sont dans var/storage/notes.sqlite. Les deux fichiers sont des données persistantes, distinctes du cache.
+
+Après config:init, appliquer les migrations métier :
 
     php bin/console migrations:plan
     php bin/console migrations:migrate --execute
     php bin/console demo:notes add "Ma première note"
-    php bin/console demo:notes
 
-La page d'accueil affiche les notes via Controller → Service → Repository → Doctrine ORM, avec des identifiants GsId. La saisie en base est disponible par la console. Un retour arrière avec migrations:migrate --target=0 --execute supprime la table et ses notes.
+Les notes passent par Doctrine ORM et utilisent GsId. Le démarrage n'exécute pas de migration métier.
 
-Le test tests/database.php utilise une base SQLite temporaire distincte de la démonstration. Il vérifie migrations, ORM, GsId, rendu HTML et descente, puis nettoie ses propres tables.
+## Serveur local
 
-## Organisation
+    php bin/console assets:install
+    php -S 127.0.0.1:8082 -t public
 
-- public/index.php : entrée HTTP lorsque le profil en dispose.
-- bin/console : entrée CLI commune.
-- src/Kernel.php : noyau propre à l'application.
-- config/packages/ : paramètres ; config/services.php : services ; config/routes.php et config/routes/ : routes pour les profils HTTP.
-- config/bundles.php : modules Ender explicitement activés par environnement.
-- src/Controller, Service, Repository, Entity et Command : responsabilités séparées, selon les besoins du profil.
-- templates et translations : vues Odyssey et catalogues JSON pour les applications web.
-- assets : sources ; public/assets : copie installée avec assets:install.
-- var/cache et var/log : données d'exécution ; var/storage : données persistantes à conserver.
-- tests/smoke.php : vérifications propres au projet, sans dépendance au projet QualityAssurance.
+## Vérification et organisation
 
-La configuration PHP est active par défaut. Un fichier packages, services ou routes peut être remplacé par son équivalent .yaml/.yml avec ext-yaml ; ne pas conserver deux formats pour le même nom. Les services YAML utilisent une déclaration class/arguments explicite. Il ne s'agit pas de la syntaxe complète de Symfony DI et aucun autowiring implicite n'est activé.
+    composer test
 
-[Architecture et configuration](../../Php-Ender-Documentation/APPLICATIONS.md). Les versions des dépendances sont conservées dans composer.lock. Les dépôts path locaux ne ciblent que les composants requis.
+tests/smoke.php utilise une configuration JSON temporaire et son propre autoload. Il ne modifie pas les réglages persistés de l'application.
+
+Les profils SQL ont aussi tests/database.php : configuration SQL isolée, migrations, ORM, GsId, rendu et descente. Pour MySQL, fournir ENDER_TEST_APP_DATABASE avec un schéma dédié ender_test_*.
+
+src contient le code ; les fabriques éventuelles sont dans src/Factory. public est la seule racine web. Les templates, traductions et assets restent des ressources. var/config et var/storage contiennent des données persistantes ; var/cache est régénérable.
+
+[Contrat complet de configuration](../../Php-Ender-Documentation/APPLICATIONS.md) · [Validation alpha.16](../../Php-Ender-Documentation/VALIDATION-ALPHA16.md).
