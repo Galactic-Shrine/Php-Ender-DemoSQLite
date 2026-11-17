@@ -1,0 +1,1 @@
+<?php return ['doctrine' => ['connection' => ['path' => '%env(ENDER_TEST_SQLITE_PATH)%']]];
