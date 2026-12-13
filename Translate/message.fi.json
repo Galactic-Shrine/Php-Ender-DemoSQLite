@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Tervetuloa Ender-hakemukseen.",
+  "app.description": "Sovellus omalla ytimellä, ohjaimilla, palveluilla ja Odyssey-näkymillä.",
+  "app.notes": "Tallennetut muistiinpanot",
+  "app.empty": "Muistiinpanoja ei ole tallennettu.",
+  "app.database": "Tietokanta",
+  "app.note_title": "Nimi",
+  "app.title": "Ender + SQLite"
+}

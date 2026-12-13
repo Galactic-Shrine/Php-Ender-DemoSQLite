@@ -1,0 +1,9 @@
+{
+  "app.title": "Ender + SQLite",
+  "app.welcome": "ברוכים הבאים ליישום הסופי שלך.",
+  "app.description": "יישום עם הקרנל שלו, בקרים, שירותים והשקפות אודיסיאה.",
+  "app.notes": "תגית: Saved",
+  "app.empty": "אין רשימות שנשמרו.",
+  "app.database": "מסד הנתונים Database",
+  "app.note_title": "כותרת Title"
+}

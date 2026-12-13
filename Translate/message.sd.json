@@ -1,0 +1,9 @@
+{
+  "app.welcome": "خوش آمديد توهان جي درخواست ۾.",
+  "app.description": "ان جي ذاتي ڪرنل، کنٹرولر، خدمت ۽ اوديسي نظر سان هڪ اپليشن آهي.",
+  "app.notes": "نصيحتون بچاؤ",
+  "app.empty": "ڪو نصيحت نه آهي.",
+  "app.database": "بيانات",
+  "app.note_title": "عنوان",
+  "app.title": "Ender + SQLite"
+}

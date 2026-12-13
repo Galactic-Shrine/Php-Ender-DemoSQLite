@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Asante kwa maombi yako ya mwisho.",
+  "app.description": "Maombi na kernel yake mwenyewe, controllers, huduma na maoni ya Odyssey.",
+  "app.notes": "Taarifa zilizohifadhiwa",
+  "app.empty": "Hakuna maelezo yaliyohifadhiwa.",
+  "app.database": "Database ya database",
+  "app.note_title": "Kichwa cha jina",
+  "app.title": "Ender + SQLite"
+}

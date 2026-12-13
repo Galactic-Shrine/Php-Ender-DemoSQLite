@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Chào mừng đến với đơn xin việc của anh.",
+  "app.description": "Một ứng dụng với hạt nhân, bộ điều khiển của chính nó, dịch vụ và quan điểm của máy tính.",
+  "app.notes": "Lưu ghi chú",
+  "app.empty": "Không có ghi chú lưu.",
+  "app.database": "Cơ sở dữ liệu",
+  "app.note_title": "Tựa",
+  "app.title": "Ender + SQLite"
+}

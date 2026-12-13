@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Misaotra amin'ny fangatahanao Ender.",
+  "app.description": "Ny fampiharana miaraka amin'ny kernel manokana, ny mpizara, ny tolotra ary ny fahita Odyssey.",
+  "app.notes": "Ny famonjena ny note",
+  "app.empty": "Tsy misy ny famonjena.",
+  "app.database": "Ny Database",
+  "app.note_title": "Ny anaran'ny",
+  "app.title": "Ender + SQLite"
+}

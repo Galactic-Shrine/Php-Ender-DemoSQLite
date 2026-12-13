@@ -1,0 +1,9 @@
+{
+  "app.welcome": "የእርስዎ Ender መተግበሪያ ላይ ይሆናል.",
+  "app.description": "አንድ መተግበሪያ የግል ኬብል, መቆጣጠሪያዎች, አገልግሎት እና Odyssey ቪዲዮዎች ጋር.",
+  "app.notes": "የተጠበቀ ፎቶዎች",
+  "app.empty": "ማንኛውም ጥቅል የተጠበቀ አይደለም.",
+  "app.database": "መለያዎች",
+  "app.note_title": "መኖሪያ ቤት",
+  "app.title": "Ender + SQLite"
+}

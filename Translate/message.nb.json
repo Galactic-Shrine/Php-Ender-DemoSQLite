@@ -1,0 +1,8 @@
+{
+  "app.welcome": "Velkommen til din Ender-applikasjon.",
+  "app.description": "Et program med sin egen kjerne, kontrollere, tjenester og Odyssey visninger.",
+  "app.notes": "Lagre notater",
+  "app.empty": "Ingen notater lagret.",
+  "app.note_title": "Titel",
+  "app.title": "Ender + SQLite"
+}

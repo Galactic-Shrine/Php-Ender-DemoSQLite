@@ -1,0 +1,9 @@
+{
+  "app.title": "Ender + SQLite",
+  "app.welcome": "欢迎使用您的 Ender 应用程序。",
+  "app.description": "具有自有内核,控制器,服务和奥德赛视图的应用程序.",
+  "app.notes": "已保存的笔记",
+  "app.empty": "没有保存注释。",
+  "app.database": "数据库",
+  "app.note_title": "标题"
+}

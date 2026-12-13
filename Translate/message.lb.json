@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Wëllt Iech op Är Ender Applikatioun.",
+  "app.description": "An Anwendung mat sengem Kernel, Kontrollstellen, Dienste an Odyssey Visioun.",
+  "app.notes": "Duerfir gëtt notéiert",
+  "app.empty": "Et gëtt keng Notizen.",
+  "app.database": "Databasen",
+  "app.note_title": "Titel",
+  "app.title": "Ender + SQLite"
+}

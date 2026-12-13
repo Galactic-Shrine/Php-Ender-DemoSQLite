@@ -1,0 +1,9 @@
+{
+  "app.title": "Ender + SQLite",
+  "app.welcome": "Ender uygulamanıza hoş geldiniz.",
+  "app.description": "Kendi çekirdeği, kontrolörleri, hizmetleri ve Odyssey görüşleri ile bir uygulama.",
+  "app.notes": "Saved notları",
+  "app.empty": "Hiçbir not kurtarıldı.",
+  "app.database": "Veritabanı Veri Tabanı",
+  "app.note_title": "Başlık:"
+}

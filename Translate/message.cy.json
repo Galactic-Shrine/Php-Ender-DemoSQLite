@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Ymchwiliad ar gyfer y Ender.",
+  "app.description": "Mae'r app gyda'r ymerel, controller, gwasanaeth a Odyssey y ymerel.",
+  "app.notes": "Yn ôl notu",
+  "app.empty": "Mae'r ffatri yn cael ei safonu.",
+  "app.database": "Databas",
+  "app.note_title": "Tydl",
+  "app.title": "Ender + SQLite"
+}

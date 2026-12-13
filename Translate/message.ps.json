@@ -1,0 +1,9 @@
+{
+  "app.welcome": "د خپل Ender درخواست خوش آمدید.",
+  "app.description": "د خپل کورل، کنټرولر، د خدمتونو او د اودیسيي ویډیو سره یو اپلیکیشن.",
+  "app.notes": "د نښلونه",
+  "app.empty": "نه نږدې نږدې.",
+  "app.database": "د معلوماتو",
+  "app.note_title": "د عنوان",
+  "app.title": "Ender + SQLite"
+}

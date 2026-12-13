@@ -1,0 +1,9 @@
+{
+  "app.welcome": "ສະພາບອາກາດໃນ Ender ຂອງທ່ານ",
+  "app.description": "ຊອບແວທີ່ມີ kernel, ການຄວບຄຸມ, ການບໍລິການແລະ view Odyssey.",
+  "app.notes": "ຄວາມຄິດເຫັນ",
+  "app.empty": "ບໍ່ມີໂທລະສັບມືຖື.",
+  "app.database": "ລະຫັດ QR",
+  "app.note_title": "ຫນ້າທໍາອິດ",
+  "app.title": "Ender + SQLite"
+}

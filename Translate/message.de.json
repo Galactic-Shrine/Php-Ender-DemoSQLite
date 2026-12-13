@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Willkommen zu Ihrer Ender-Anwendung.",
+  "app.description": "Eine Anwendung mit eigenem Kernel, Controllern, Services und Odyssey-Ansichten.",
+  "app.notes": "Gespeicherte Notizen",
+  "app.empty": "Keine Notizen gespeichert.",
+  "app.database": "Datenbank",
+  "app.note_title": "Titel",
+  "app.title": "Ender + SQLite"
+}

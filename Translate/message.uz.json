@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Ender aplikasyonda sizga hoşgadi.",
+  "app.description": "Bir aplikasyon, öz kernel, kontrollar, hizmetler, Odyssey viziyalarga.",
+  "app.notes": "Notlar bilan bilan",
+  "app.empty": "Noqlar bilan bilan saladi.",
+  "app.database": "Databas",
+  "app.note_title": "Tadiya",
+  "app.title": "Ender + SQLite"
+}

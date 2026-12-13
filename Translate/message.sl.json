@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Dobrodošli v Ender aplikaciji.",
+  "app.description": "Aplikacija z lastnim jedrom, krmilniki, storitvami in pogledi na Odisejo.",
+  "app.notes": "Shranjene opombe",
+  "app.empty": "Ni shranjenih sporočil.",
+  "app.database": "Zbirka podatkov",
+  "app.note_title": "Naslov",
+  "app.title": "Ender + SQLite"
+}

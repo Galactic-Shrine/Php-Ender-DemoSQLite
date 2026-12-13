@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Fáilte chuig d’iarratas Ender.",
+  "app.description": "Iarratas lena eithne, rialaitheoirí, seirbhísí agus tuairimí Odyssey féin.",
+  "app.notes": "Nótaí Sábháil",
+  "app.empty": "Uimh nótaí a shábháil.",
+  "app.database": "Bunachar Sonraí",
+  "app.note_title": "Teideal",
+  "app.title": "Ender + SQLite"
+}

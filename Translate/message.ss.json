@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Ngena ngemvume nge-Ender",
+  "app.description": "I-application nge-cernel, i-controller, i-services kanye ne-Odyssey imizuzu.",
+  "app.notes": "Ngena ngemvume",
+  "app.empty": "Ngena ngemvume",
+  "app.database": "TITSaholic",
+  "app.note_title": "Ngena ngemvume",
+  "app.title": "Ender + SQLite"
+}

@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Dobrodošli na Vašu Ender prijavu.",
+  "app.description": "Aplikacija sa svojim jezerom, kontrolorima, uslugama i Odyssey pogledima.",
+  "app.notes": "sačuvane beleške",
+  "app.empty": "Nije sačuvana nijedna knjiga.",
+  "app.database": "baza podataka",
+  "app.note_title": "Naslovnica",
+  "app.title": "Ender + SQLite"
+}

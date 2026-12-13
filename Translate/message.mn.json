@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Эндэр хэрэгцээтэй хуваалцах.",
+  "app.description": "Энэ нь өөрийн ядрал, контролер, үйлчилгээ, Odyssey үзэсгэлэнтэй хэрэглээ.",
+  "app.notes": "Загварын зураг",
+  "app.empty": "Үнэгүй татаж авахгүй.",
+  "app.database": "багийн",
+  "app.note_title": "Нүүр хуудас",
+  "app.title": "Ender + SQLite"
+}

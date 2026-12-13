@@ -1,0 +1,9 @@
+{
+  "app.welcome": "به درخواست Ender خود خوش آمدید.",
+  "app.description": "یک برنامه با هسته، کنترل کننده ها، خدمات و دیدگاه های ادیسه خود.",
+  "app.notes": "یادداشت های ذخیره شده",
+  "app.empty": "هیچ یادداشتی ذخیره نشد.",
+  "app.database": "پایگاه داده Database",
+  "app.note_title": "عنوان Title",
+  "app.title": "Ender + SQLite"
+}

@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Welcome to ender app.",
+  "app.description": "Un app ar its own kernel, controlers, services an Odyssey views.",
+  "app.notes": "Sujet notis",
+  "app.empty": "No no no no no no no no no no",
+  "app.database": "Databas",
+  "app.note_title": "Titul",
+  "app.title": "Ender + SQLite"
+}

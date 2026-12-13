@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Mirë se vini në aplikimin tuaj Ender.",
+  "app.description": "Një zbatim me kokrrat e tij, kontrolluesit, shërbimet dhe pikëpamjet Odise.",
+  "app.notes": "Shënimet e ruajtura",
+  "app.empty": "S'ka shënime.",
+  "app.database": "Databaza",
+  "app.note_title": "Titulli",
+  "app.title": "Ender + SQLite"
+}

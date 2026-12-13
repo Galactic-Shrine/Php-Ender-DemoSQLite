@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Tere tulemast oma Enderi rakendusse.",
+  "app.description": "Rakendus, millel on oma kernel, kontrollerid, teenused ja Odyssey vaated.",
+  "app.notes": "Salvestatud märkmed",
+  "app.empty": "Märkmeid pole salvestatud.",
+  "app.database": "Andmebaas",
+  "app.note_title": "Pealkiri",
+  "app.title": "Ender + SQLite"
+}

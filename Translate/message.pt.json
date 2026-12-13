@@ -1,0 +1,9 @@
+{
+  "app.title": "Ender + SQLite",
+  "app.welcome": "Bem-vindo ao seu aplicativo Ender.",
+  "app.description": "Uma aplicação com seu próprio kernel, controladores, serviços e visualizações Odyssey.",
+  "app.notes": "Notas salvas",
+  "app.empty": "Não foram gravadas notas.",
+  "app.database": "Base de dados",
+  "app.note_title": "Título"
+}

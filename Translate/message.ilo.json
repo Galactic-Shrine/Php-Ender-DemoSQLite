@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Agtawenak idi iti panapuan ti Ender.",
+  "app.description": "Ti maysa a app ken ti maysa a kernel, controller, service ken Odyssey view.",
+  "app.notes": "Kitaen dagiti ladawan.",
+  "app.empty": "Ti maysa a nota ket addaan iti salvation.",
+  "app.database": "Database iti",
+  "app.note_title": "Kitaen dagiti ladawan.",
+  "app.title": "Ender + SQLite"
+}

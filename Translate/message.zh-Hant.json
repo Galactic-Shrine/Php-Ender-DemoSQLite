@@ -1,0 +1,9 @@
+{
+  "app.title": "Ender + SQLite",
+  "app.welcome": "歡迎收看您的 Ender 應用程式。",
+  "app.description": "有自有內核、控制器、服務和 Odyssey 檢視的應用程式。",
+  "app.notes": "已儲存的音符",
+  "app.empty": "沒有儲存音符。",
+  "app.database": "數據庫",
+  "app.note_title": "第 一 章"
+}

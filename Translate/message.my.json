@@ -1,0 +1,9 @@
+{
+  "app.welcome": "သင့်ရဲ့ Ender သို့သင်တို့ကိုအကြံပြုပါ.",
+  "app.description": "အဆိုပါ kernel ကို, Controller ကို, Service ကို နှင့် Odyssey View ကိုရှိပါတယ်.",
+  "app.notes": "နေအိမ် နေအိမ်",
+  "app.empty": "အဆိုပါမဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်",
+  "app.database": "နေအိမ်",
+  "app.note_title": "နေအိမ်",
+  "app.title": "Ender + SQLite"
+}

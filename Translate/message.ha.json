@@ -1,0 +1,8 @@
+{
+  "app.welcome": "Sauke a cikin Ender tafiya.",
+  "app.description": "A wannan app tare da wani kernel, controller, service da kuma Odyssey views.",
+  "app.notes": "Sauke notas",
+  "app.empty": "Yadda ya sauke.",
+  "app.note_title": "titulu",
+  "app.title": "Ender + SQLite"
+}

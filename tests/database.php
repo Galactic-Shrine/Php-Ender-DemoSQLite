@@ -1,6 +1,8 @@
 <?php
 declare(strict_types=1);
-require dirname(__DIR__) . '/vendor/autoload.php';
+$Loader = require dirname(__DIR__) . '/vendor/autoload.php';
+$Tables = in_array('--tables', $argv, true);
+if ($Tables && ($Source = getenv('ENDER_TEST_APPLICATION_SOURCE'))) { $Loader->addPsr4('GalacticShrine\\Ender\\Application\\', $Source . '/src', true); }
 
 use App\Kernel;
 use Doctrine\DBAL\Connection;
@@ -17,6 +19,7 @@ $Manifest = json_decode(file_get_contents($Root . '/composer.json'), true, flags
 $Mysql = $Manifest['extra']['ender']['storage'] === 'mysql';
 $_SERVER['APP_ENV'] = $_ENV['APP_ENV'] = 'test';
 $_SERVER['ENDER_CONFIG_BACKEND'] = $Mysql ? 'mysql' : 'sqlite';
+if ($Tables) { $_SERVER['ENDER_CONFIG_LAYOUT'] = 'tables'; $_SERVER['ENDER_CONFIG_DATABASE_MODE'] = 'shared'; }
 $_SERVER['ENDER_CONFIG_KEY'] = 'test.application.' . bin2hex(random_bytes(8));
 $Directory = sys_get_temp_dir() . '/ender-app-database-' . bin2hex(random_bytes(8));
 $SqlitePath = $Directory . '/database.sqlite';
@@ -54,7 +57,7 @@ if ($Mysql) {
 $Initialized = false;
 $Probe = null;
 try {
-    $Run(['config:init', '--file=' . $Root . '/resources/configuration.initial.json', '--execute']);
+    $Run(['config:init', '--file=' . $Root . '/resources/configuration.' . ($Tables ? 'tables.' : '') . 'initial.json', '--execute']);
     $Initialized = true;
     $Check(str_contains($Run(['config:status']), 'Backend: ' . ($Mysql ? 'mysql' : 'sqlite')), 'Wrong configuration backend');
     $Run(['migrations:plan']);
@@ -88,7 +91,10 @@ try {
         $Connection->executeStatement('DROP TABLE IF EXISTS ender_demo_notes');
         $Connection->executeStatement('DROP TABLE IF EXISTS ender_migration_versions');
         $Cleanup->Terminate();
-        $ConfigConnection->executeStatement('DELETE FROM ender_documents WHERE document_key = ?', [$Bootstrap->Key]);
+        if ($Tables) {
+            foreach (array_keys($Bootstrap->Schema->Tables()) as $Table) { $ConfigConnection->executeStatement('DELETE FROM ' . $ConfigConnection->quoteIdentifier($Table) . ' WHERE _document = ?', [$Bootstrap->Key]); }
+            $ConfigConnection->executeStatement('DELETE FROM ender_configuration WHERE document_key = ?', [$Bootstrap->Key]);
+        } else { $ConfigConnection->executeStatement('DELETE FROM ender_documents WHERE document_key = ?', [$Bootstrap->Key]); }
     }
     $ConfigConnection->close();
     gc_collect_cycles();

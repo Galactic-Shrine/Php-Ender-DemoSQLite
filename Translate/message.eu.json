@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Ongi etorri Ender aplikaziora.",
+  "app.description": "Aplikazio bat bere nukleoarekin, kontroladoreekin, zerbitzuekin eta Odyssey-ren ikuspegiekin.",
+  "app.notes": "Gordetako oharrak",
+  "app.empty": "Ez da oharrik gorde.",
+  "app.database": "Datu-basea",
+  "app.note_title": "Titulua",
+  "app.title": "Ender + SQLite"
+}

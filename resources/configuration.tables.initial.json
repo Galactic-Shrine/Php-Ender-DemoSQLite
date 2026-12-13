@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "parameters": {
+    "doctrine": {
+      "label": "SQLite",
+      "entity_paths": [
+        "%project_dir%/src/Entity"
+      ],
+      "migrations": {
+        "App\\Migrations": "%project_dir%/migrations"
+      }
+    },
+    "framework": {
+      "name": "Ender + SQLite",
+      "locale": "fr",
+      "locales": [
+        "fr",
+        "en"
+      ]
+    },
+    "odyssey": {
+      "cache": false
+    }
+  },
+  "modules": {
+    "App\\Module\\DoctrineModule": {
+      "all": true
+    },
+    "GalacticShrine\\Ender\\DevTool\\DevToolModule": {
+      "dev": true
+    },
+    "GalacticShrine\\Ender\\DevToolDoctrine\\DoctrineModule": {
+      "dev": true
+    }
+  },
+  "services": {
+    "Doctrine\\ORM\\EntityManagerInterface": {
+      "factory": [
+        "App\\Factory\\DoctrineFactory",
+        "EntityManager"
+      ],
+      "arguments": [
+        {
+          "service": "Doctrine\\DBAL\\Connection"
+        },
+        {
+          "service": "GalacticShrine\\Ender\\Application\\Configuration"
+        }
+      ]
+    },
+    "App\\Repository\\NoteRepository": {
+      "class": "App\\Repository\\NoteRepository",
+      "arguments": [
+        {
+          "service": "Doctrine\\ORM\\EntityManagerInterface"
+        }
+      ]
+    },
+    "App\\Service\\NoteService": {
+      "class": "App\\Service\\NoteService",
+      "arguments": [
+        {
+          "service": "App\\Repository\\NoteRepository"
+        }
+      ]
+    },
+    "App\\Controller\\HomeController": {
+      "class": "App\\Controller\\HomeController",
+      "arguments": [
+        {
+          "service": "App\\Service\\NoteService"
+        }
+      ]
+    },
+    "App\\Command\\NoteCommand": {
+      "class": "App\\Command\\NoteCommand",
+      "arguments": [
+        {
+          "provider": "App\\Service\\NoteService"
+        }
+      ]
+    }
+  },
+  "commands": [
+    "App\\Command\\NoteCommand"
+  ],
+  "routes": {
+    "home": {
+      "path": "/",
+      "controller": [
+        "App\\Controller\\HomeController",
+        "Index"
+      ]
+    }
+  },
+  "environments": {
+    "test": {
+      "parameters": {}
+    },
+    "dev": {
+      "parameters": {
+        "devtool": {
+          "enabled": true,
+          "toolbar": true,
+          "path": "/_devtool",
+          "max_profiles": 20,
+          "lifetime": 86400
+        },
+        "doctrine": {
+          "middlewares": [
+            "GalacticShrine\\Ender\\DevToolDoctrine\\QueryMiddleware"
+          ]
+        }
+      }
+    }
+  },
+  "recipes": {
+    "ender/devtool": {
+      "version": "0.1.0",
+      "channel": "official",
+      "checksum": "bb0ab38946aa019f5fdc2aea4099c3fc8aa3e0dd85ca3923fed625e920831582",
+      "configuration": [
+        {
+          "path": [
+            "modules",
+            "GalacticShrine\\Ender\\DevTool\\DevToolModule"
+          ],
+          "mode": "add",
+          "value": {
+            "dev": true
+          },
+          "owned": true
+        },
+        {
+          "path": [
+            "environments",
+            "dev",
+            "parameters",
+            "devtool"
+          ],
+          "mode": "add",
+          "value": {
+            "enabled": true,
+            "toolbar": true,
+            "path": "/_devtool",
+            "max_profiles": 20,
+            "lifetime": 86400
+          },
+          "owned": true
+        }
+      ],
+      "files": []
+    },
+    "ender/devtool-doctrine": {
+      "version": "0.1.0",
+      "channel": "official",
+      "checksum": "a4c8a2282f91b24771202878aa13b520ca08ed9aae3b4c764a4f02b8d00fb09a",
+      "configuration": [
+        {
+          "path": [
+            "modules",
+            "GalacticShrine\\Ender\\DevToolDoctrine\\DoctrineModule"
+          ],
+          "mode": "add",
+          "value": {
+            "dev": true
+          },
+          "owned": true
+        },
+        {
+          "path": [
+            "environments",
+            "dev",
+            "parameters",
+            "doctrine",
+            "middlewares"
+          ],
+          "mode": "append",
+          "value": "GalacticShrine\\Ender\\DevToolDoctrine\\QueryMiddleware",
+          "owned": true
+        }
+      ],
+      "files": []
+    }
+  }
+}

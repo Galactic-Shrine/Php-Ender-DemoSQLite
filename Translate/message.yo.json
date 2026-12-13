@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Ni ibamu si rẹ Ender apẹrẹ.",
+  "app.description": "A apẹrẹ pẹlu awọn ise kernel, awọn controller, awọn iṣẹ ati awọn Odyssey iṣakoso.",
+  "app.notes": "Iṣakoso Iṣakoso",
+  "app.empty": "Ti o ba wa ni ibamu.",
+  "app.database": "Iṣakoso Data",
+  "app.note_title": "Iṣakoso",
+  "app.title": "Ender + SQLite"
+}

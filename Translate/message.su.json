@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Selamat datang dina aplikasi Ender.",
+  "app.description": "Aplikasi jeung kernel sorangan, kontroler, jasa jeung pandangan Odyssey.",
+  "app.notes": "Demi sasatoan anu dimaksud",
+  "app.empty": "Ieu aya nu nyadiakeun.",
+  "app.database": "pangkalan data",
+  "app.note_title": "Ieu judul",
+  "app.title": "Ender + SQLite"
+}

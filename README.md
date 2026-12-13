@@ -46,6 +46,7 @@ Les notes passent par Doctrine ORM et utilisent GsId. Le démarrage n'exécute p
 ## Serveur local
 
     php bin/console assets:install
+    php bin/console assets:publish
     php -S 127.0.0.1:8082 -t public
 
 ## Vérification et organisation
@@ -69,3 +70,9 @@ DevTool est activé pour le développement local. Son interface et sa barre util
 ## Contrôleurs
 
 Cette application utilise AbstractController de FrameworkBundle. Render passe par OdysseyTE ; les services métier restent injectés par le constructeur. Les définitions correspondantes restent dans le stockage de configuration choisi.
+
+## Profil SQL structuré préparé
+
+Pour une **nouvelle installation** avec les sources Ender courantes, préparer l’environnement depuis `.env.tables.example` puis importer `resources/configuration.tables.initial.json`. Le mode est une base commune par défaut; l’ancien environnement et le modèle historique restent conservés. Pour une base existante, exporter sa configuration et préparer sa conversion au lieu d’importer ce modèle. La fabrique de types/middlewares Doctrine reste en code et utilise le profil protégé.
+
+`tests/database.php --tables` valide dans une base jetable le cycle configuration, migrations, ORM/GsId, HTTP et descente. Le runner `Php-Ender-QualityAssurance/tools/test-configuration.ps1 -DemosOnly` fournit les coordonnées temporaires et teste les deux runtimes configurés. [Guide](../../Php-Ender-Documentation/CONFIGURATION-SQL.md).

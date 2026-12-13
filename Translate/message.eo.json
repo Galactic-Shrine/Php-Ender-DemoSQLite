@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Bonvenon al via ender-aplikaĵo.",
+  "app.description": "Apliko kun sia propra kerno, regiloj, servoj kaj Odiseado-vidoj.",
+  "app.notes": "Saved notoj",
+  "app.empty": "Neniuj notoj savis.",
+  "app.database": "Datumbazo Datumbazo",
+  "app.note_title": "Titolo",
+  "app.title": "Ender + SQLite"
+}

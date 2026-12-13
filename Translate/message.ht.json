@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Welcome nan aplikasyon ou Ender.",
+  "app.description": "Yon aplikasyon ak nòm li yo, kontwòl yo, sèvis yo ak odyssey vizyon.",
+  "app.notes": "Nòt pou yo",
+  "app.empty": "Nenpòt nan notè yo te ranpli.",
+  "app.database": "baz done",
+  "app.note_title": "Titèl",
+  "app.title": "Ender + SQLite"
+}

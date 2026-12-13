@@ -1,0 +1,9 @@
+{
+  "app.title": "Ender + SQLite",
+  "app.welcome": "エンドアのアプリケーションへようこそ。",
+  "app.description": "独自のカーネル、コントローラー、サービス、Odysseyビューのアプリケーション。",
+  "app.notes": "保存されたメモ",
+  "app.empty": "メモは保存されません。",
+  "app.database": "データベース",
+  "app.note_title": "タイトル"
+}

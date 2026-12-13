@@ -1,0 +1,9 @@
+{
+  "app.welcome": "உங்கள் Ender பயன்பாட்டை வரவேற்கிறோம்.",
+  "app.description": "A application with its own kernel, கட்டுப்பாடுகள், சேவைகள் மற்றும் Odyssey பார்வைகள்.",
+  "app.notes": "காப்பாற்றப்பட்ட பதிவுகள்",
+  "app.empty": "பதிவுகள் காப்பாற்றப்படவில்லை.",
+  "app.database": "தரவுத்தளம்",
+  "app.note_title": "தலைப்பு",
+  "app.title": "Ender + SQLite"
+}

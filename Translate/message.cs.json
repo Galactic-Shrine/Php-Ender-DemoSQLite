@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Vítejte v Ender aplikaci.",
+  "app.description": "Aplikace s vlastním jádrem, regulátory, služby a Odyssey názory.",
+  "app.notes": "Uložené poznámky",
+  "app.empty": "Žádné poznámky.",
+  "app.database": "Databáze",
+  "app.note_title": "Název",
+  "app.title": "Ender + SQLite"
+}

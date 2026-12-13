@@ -1,0 +1,9 @@
+{
+  "app.welcome": "សូមស្វាគមន៍មកដល់ការទិញ Ender របស់អ្នក។",
+  "app.description": "កម្មវិធីដែលមាន kernel របស់ខ្លួន, អ្នកគ្រប់គ្រង, អ្នកសេវាកម្មនិង ការមើល Odyssey ។",
+  "app.notes": "ការពារសៀវភៅ",
+  "app.empty": "មិនបានសាកល្បងសាកល្បង",
+  "app.database": "ទិន្នន័យ",
+  "app.note_title": "សៀវភៅ",
+  "app.title": "Ender + SQLite"
+}

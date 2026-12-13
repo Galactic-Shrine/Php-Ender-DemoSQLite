@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Ласкаво просимо до програми Ender.",
+  "app.description": "Додаток з власним ядром, контролерами, сервісами та переглядом Odyssey.",
+  "app.notes": "Збережені ноти",
+  "app.empty": "Немає нот, збережених.",
+  "app.database": "База даних",
+  "app.note_title": "Заголовок",
+  "app.title": "Ender + SQLite"
+}

@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Benvingut a la vostra aplicació final.",
+  "app.description": "Una aplicació amb el seu propi nucli, controladors, serveis i vistes Odyssey.",
+  "app.notes": "Notes desades@ info: whatsthis",
+  "app.empty": "No s' han desat notes. @ info: status",
+  "app.database": "Base de dades",
+  "app.note_title": "Títol",
+  "app.title": "Ender + SQLite"
+}

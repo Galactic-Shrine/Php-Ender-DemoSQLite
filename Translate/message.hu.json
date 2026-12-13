@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Üdvözöljük az Ender jelentkezési lapján.",
+  "app.description": "Egy alkalmazás saját kernel, vezérlők, szolgáltatások és Odyssey nézeteket.",
+  "app.notes": "Mentett bankjegyek",
+  "app.empty": "Nincs mentés.",
+  "app.database": "Adatbázis",
+  "app.note_title": "Cím",
+  "app.title": "Ender + SQLite"
+}

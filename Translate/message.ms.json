@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Selamat datang di aplikasi Ender-mu.",
+  "app.description": "Aplikasi dengan kernel, pengendali, layanan dan tampilan Odyssey sendiri.",
+  "app.notes": "Nota-nota bukti yang teradap",
+  "app.empty": "Nota kaki tidak disimpan.",
+  "app.database": "Pangkalan Data Database",
+  "app.note_title": "Gelaran",
+  "app.title": "Ender + SQLite"
+}

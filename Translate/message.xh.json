@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Ukuhambisa kwizicelo Ender yakho.",
+  "app.description": "I-application kunye ne-cernel, i-controller, i-service kunye ne-Odyssey.",
+  "app.notes": "Ukusetyenziswa",
+  "app.empty": "I-Note ye-Note yeNote yeNote yeNote yeNote yeNote yeNote yeNote.",
+  "app.database": "Umgangatho",
+  "app.note_title": "Umthamo",
+  "app.title": "Ender + SQLite"
+}

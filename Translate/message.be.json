@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Вітаем Вас з заявай.",
+  "app.description": "Апликацыя з сваім ядрам, кантролямі, паслугамі і відэа Odyssey.",
+  "app.notes": "Забяспечаныя ноты",
+  "app.empty": "Ніякіх дакументаў не спасылаецца.",
+  "app.database": "База дадзеных",
+  "app.note_title": "Назва",
+  "app.title": "Ender + SQLite"
+}

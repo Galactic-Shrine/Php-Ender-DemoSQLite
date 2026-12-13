@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Välkommen till din Ender-applikation.",
+  "app.description": "En applikation med sin egen kärna, controllers, tjänster och Odyssey utsikt.",
+  "app.notes": "Säljda anteckningar",
+  "app.empty": "Inga anteckningar sparade.",
+  "app.database": "Databas",
+  "app.note_title": "Titel",
+  "app.title": "Ender + SQLite"
+}

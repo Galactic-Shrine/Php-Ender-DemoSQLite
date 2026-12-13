@@ -1,0 +1,9 @@
+{
+  "app.title": "Ender + SQLite",
+  "app.welcome": "Ender 응용 프로그램에 오신 것을 환영합니다.",
+  "app.description": "자체 커널, 컨트롤러, 서비스 및 Odyssey 조회를 가진 응용 프로그램.",
+  "app.notes": "저장된 노트",
+  "app.empty": "저장되지 않습니다.",
+  "app.database": "관련 기사",
+  "app.note_title": "의논하기"
+}

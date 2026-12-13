@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Bine aţi venit la cererea Ender.",
+  "app.description": "O aplicație cu propriul nucleu, controlere, servicii și vizualizări Odyssey.",
+  "app.notes": "Note salvate",
+  "app.empty": "Nici o notă salvată.",
+  "app.database": "Baza de date",
+  "app.note_title": "Titlu",
+  "app.title": "Ender + SQLite"
+}

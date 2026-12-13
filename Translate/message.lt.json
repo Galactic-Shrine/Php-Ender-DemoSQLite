@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Sveiki atvykę į savo Ender programą.",
+  "app.description": "Programa su savo branduolio, valdikliai, paslaugos ir Odissey peržiūros.",
+  "app.notes": "Taupytos pastabos",
+  "app.empty": "Notes neišsaugota.",
+  "app.database": "@ info: tooltip",
+  "app.note_title": "Pavadinimas",
+  "app.title": "Ender + SQLite"
+}

@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Velkomin til Ender umsókn þíns.",
+  "app.description": "A hugbúnaður með eigin kjarna, stjórnendur, þjónustu og Odyssey sýningar.",
+  "app.notes": "Sparað notum",
+  "app.empty": "Ekki er sparað neitt.",
+  "app.database": "Databálið",
+  "app.note_title": "Titluð",
+  "app.title": "Ender + SQLite"
+}

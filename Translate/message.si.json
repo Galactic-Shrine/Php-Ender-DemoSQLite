@@ -1,0 +1,9 @@
+{
+  "app.welcome": "ඔබගේ Ender ඉල්ලීම සඳහා සාදරයෙන් පිළිගනිමු.",
+  "app.description": "තමන්ගේ kernel, 컨트롤러, සේවාවන් සහ Odyssey දර්ශන සමඟ යෙදුම්.",
+  "app.notes": "බේරගත් සටහන",
+  "app.empty": "කිසිදු සටහනක් බේරගන්නවා නැත.",
+  "app.database": "දත්ත базы",
+  "app.note_title": "Title නම",
+  "app.title": "Ender + SQLite"
+}

@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Ender proqramına qoşulun.",
+  "app.description": "Öz çekirdek, kontrolerləri, xidmətlər və Odyssey baxışları ilə bir proqram.",
+  "app.notes": "Daxil ol",
+  "app.empty": "Qeyd etdiyiniz hesablar.",
+  "app.database": "Qeydiyyat",
+  "app.note_title": "Ümumi",
+  "app.title": "Ender + SQLite"
+}

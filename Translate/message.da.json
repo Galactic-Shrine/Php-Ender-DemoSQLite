@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Velkommen til Enders ansøgning.",
+  "app.description": "Et program med sin egen kerne, controllere, tjenester og Odyssey visninger.",
+  "app.notes": "Gemte noter",
+  "app.empty": "Ingen noter gemt.",
+  "app.database": "Databasen",
+  "app.note_title": "Titel",
+  "app.title": "Ender + SQLite"
+}

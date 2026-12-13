@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Benvinguts a la vòstra candidatura.",
+  "app.description": "Una aplicacion amb son pròpri kernel, controls, servicis e visions d'Odyssey.",
+  "app.notes": "Notas salvatges",
+  "app.empty": "N'ei pas rescatat las notas.",
+  "app.database": "Base de données",
+  "app.note_title": "Titèl",
+  "app.title": "Ender + SQLite"
+}

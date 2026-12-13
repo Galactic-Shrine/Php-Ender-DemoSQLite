@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Bienveníu a la so aplicación Ender.",
+  "app.description": "Una aplicación con el so propiu nucleu, controladores, servicios y mires d'Odyssey.",
+  "app.notes": "Los notes salvajes",
+  "app.empty": "Nesti casu, nun se salvan notes.",
+  "app.database": "La base de datos",
+  "app.note_title": "Títulu",
+  "app.title": "Ender + SQLite"
+}

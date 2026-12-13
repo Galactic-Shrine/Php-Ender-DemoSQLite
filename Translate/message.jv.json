@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Selamat datang ing aplikasi Ender.",
+  "app.description": "Aplikasi kanthi kernel, kawalan, layanan lan pandangan Odyssey.",
+  "app.notes": "Nombor sing disimpan",
+  "app.empty": "Ing notis sing dijaga.",
+  "app.database": "Pangkalan Data",
+  "app.note_title": "Tajuk",
+  "app.title": "Ender + SQLite"
+}

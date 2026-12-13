@@ -1,0 +1,9 @@
+{
+  "app.welcome": "ਤੁਹਾਡਾ Ender ਐਪਲੀਕੇਸ਼ਨ ਵਿੱਚ Welcome.",
+  "app.description": "ਇੱਕ ਪ੍ਰਾਈਵੇਟ ਹੈ, ਜੋ ਕਿ ਇਸ ਦੇ ਨਕਸ਼ੇ, ਕੰਟਰੋਲਰ, ਸੇਵਾ ਅਤੇ Odyssey ਟਿੱਪਣੀ ਹੈ.",
+  "app.notes": "ਟਿੱਪਣੀ",
+  "app.empty": "ਨਿੱਜੀ ਨਿੱਜੀ ਨਿੱਜੀ ਨਿੱਜੀ",
+  "app.database": "ਟੈਟੂ ਕੰ",
+  "app.note_title": "ਟਿੱਪਣੀ",
+  "app.title": "Ender + SQLite"
+}

@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Laipni lūdzam savā Endera lietojumprogrammā.",
+  "app.description": "Aplikācija ar saviem kodoliem, kontrolieriem, pakalpojumiem un Odyssey skatiem.",
+  "app.notes": "Saglabātas piezīmes",
+  "app.empty": "Nav saglabātas piezīmes.",
+  "app.database": "Datubāze",
+  "app.note_title": "Virsraksts",
+  "app.title": "Ender + SQLite"
+}

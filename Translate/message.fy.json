@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Welkom yn jo Ender applikaasje.",
+  "app.description": "In applikaasje mei it eigen kernel, behearers, diensten en Odyssey views.",
+  "app.notes": "Yntegrearre notas",
+  "app.empty": "No notjes wurde bespard.",
+  "app.database": "Databank",
+  "app.note_title": "titel",
+  "app.title": "Ender + SQLite"
+}

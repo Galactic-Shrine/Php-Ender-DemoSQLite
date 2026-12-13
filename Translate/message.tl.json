@@ -1,0 +1,9 @@
+{
+  "app.welcome": "Maligayang pagdating sa inyong Ender application.",
+  "app.description": "Isang aplikasyon na may sarili nitong kernel, controllers, serbisyo at mga pananaw ng Odyssey.",
+  "app.notes": "Naligtas na mga nota",
+  "app.empty": "Walang natipid na nota.",
+  "app.database": "Pagtataya",
+  "app.note_title": "Titulo",
+  "app.title": "Ender + SQLite"
+}
